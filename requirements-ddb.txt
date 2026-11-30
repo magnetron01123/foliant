@@ -7,7 +7,7 @@
 # wird, steht drin.
 apsw-sqlite3mc==3.54.1.0
 beautifulsoup4==4.15.0
-httpx==0.28.1
+httpx==0.29.0
 markdownify==0.14.1    # 19.09.2026 von 0.13.1 angehoben: PYSEC-2026-1604 (Speicherfrass
                        # bei Ueberschriften wie <h9999999>). DDB-Suite gruen (26 Tests).
 rapidfuzz==3.14.6
