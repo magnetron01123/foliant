@@ -2,7 +2,7 @@
 # baut das Image neu - offene Ranges zogen bei jedem Rebuild potenziell andere Versionen,
 # ausgerechnet pymupdf4llm ist als umgebungsempfindlich dokumentiert (CONCEPT.md §4).
 # Update = bewusst Pin anheben + `make test` + Import-Stichprobe, nie beilaeufig.
-fastmcp==4.2.6          # MCP-Server. Bringt das MCP-SDK 2.x mit; `get_tools()` heisst
+fastmcp==4.2.7          # MCP-Server. Bringt das MCP-SDK 2.x mit; `get_tools()` heisst
                          # seit 3.0 `list_tools()` und liefert eine Liste (nur Tests betroffen).
 uvicorn[standard]==0.55.0  # ASGI-Server fuer den HTTP-Endpunkt (Deployment)
 starlette==1.10.0        # Charakterbogen-Web-App (app/charakterbogen/web.py) - DIREKT genutzt
@@ -13,7 +13,7 @@ pymupdf4llm==2.2         # PDF -> Markdown (Standard, kein GPU; use_ocr=False Pf
 pymupdf==2.2             # DDB-Widget-Extraktion (app/charakterbogen/ddb_pdf.py) - jetzt
                          # DIREKTE Abhaengigkeit (nicht nur transitiv via pymupdf4llm),
                          # deshalb explizit gepinnt (Auftrag §12). Muss zu pymupdf4llm passen.
-rapidfuzz==3.14.6        # tolerante Begriffssuche (B3)
+rapidfuzz==3.14.7        # tolerante Begriffssuche (B3)
 discord.py==2.7.1        # Discord-Bot (app/discord_bot/) - bringt aiohttp transitiv mit
                          # (zweiter HTTP-Stack, bewusst akzeptiert: nur der Bot nutzt ihn;
                          # Anthropic-Aufrufe bleiben auf httpx, kein anthropic-SDK)
